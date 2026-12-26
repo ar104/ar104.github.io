@@ -1,0 +1,191 @@
+:root {
+  --bg: #ffffff;
+  --text: #212121;
+  --title: #1e6c93;
+  --link: #185676;
+  --link-hover: #1e6c93;
+  --max-width: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Lato", Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0 24px 64px;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Lato", Arial, sans-serif;
+  font-size: 11pt;
+  font-weight: 400;
+  line-height: 1.6667;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  padding: 8px 12px;
+  background: var(--title);
+  color: #ffffff;
+  text-decoration: none;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 12px;
+  top: 12px;
+}
+
+.page-header {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 60px 16px 32px;
+  text-align: center;
+}
+
+.site-title {
+  margin: 0;
+  color: var(--title);
+  font-family: "Lato", Arial, sans-serif;
+  font-size: 45pt;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  line-height: 1.1;
+}
+
+.portrait-section {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 20px 16px 28px;
+  text-align: center;
+}
+
+.portrait {
+  display: inline-block;
+  width: 200px;
+  max-width: 100%;
+  height: auto;
+}
+
+.content {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 8px 16px 24px;
+}
+
+.content p {
+  margin: 12px 0 0;
+}
+
+.content > section:first-child p:first-child {
+  margin-top: 0;
+}
+
+.content-section {
+  margin-top: 12px;
+}
+
+.section-heading {
+  margin: 20px 0 12px;
+  text-align: center;
+  font-family: "Lato", Arial, sans-serif;
+  font-size: 11pt;
+  font-weight: 400;
+  line-height: 1.6667;
+  color: var(--text);
+}
+
+.section-heading-text {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.publication-item {
+  margin-top: 22px;
+}
+
+.publication-item p {
+  margin: 0;
+}
+
+.publication-item p + p {
+  margin-top: 4px;
+}
+
+.tech-report-list p {
+  margin: 12px 0 0;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+a:visited {
+  color: var(--link);
+}
+
+a:hover,
+a:active,
+a:focus-visible {
+  color: var(--link-hover);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--title);
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .site-title {
+    font-size: 38pt;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0 16px 48px;
+  }
+
+  .page-header {
+    padding: 40px 8px 20px;
+  }
+
+  .site-title {
+    font-size: 30pt;
+  }
+
+  .content {
+    padding: 8px 8px 16px;
+  }
+}
+
+@media print {
+  body {
+    padding: 0;
+    font-size: 10.5pt;
+  }
+
+  .skip-link {
+    display: none;
+  }
+
+  .page-header {
+    padding: 16px 0 12px;
+  }
+
+  a {
+    color: var(--text);
+  }
+}
